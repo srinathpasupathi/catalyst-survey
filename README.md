@@ -205,6 +205,15 @@ What backs this up, and what does not: the docs say a unique column will [elimin
 
 If you need logic between questions, files, several languages, reminders by email or serious protection against cheating, use a finished product such as [Zoho Survey](https://www.zoho.com/survey/). For elections or anything that must be secret and countable at the same time, use neither. Use this when you want a small survey you can change, or a pattern for "exactly one answer for each invitation".
 
+## Related examples
+
+- [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking): take bookings without double booking
+- [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals): submit, approve and reject expenses with an audit trail
+- [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board): collect ideas and votes from visitors
+- [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk): tickets, replies and internal notes
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT
