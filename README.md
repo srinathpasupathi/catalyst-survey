@@ -4,6 +4,8 @@ A small survey app on Catalyst by Zoho: write questions, share a public link or 
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 - Four kinds of questions: one choice, several choices, a rating from 1 to 5, and short text.
 - An invitation link gives one answer, also when the button is pressed twice or the reply gets lost.
 - Every answer stays with the version of the questions that the person saw.
