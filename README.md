@@ -196,7 +196,7 @@ What backs this up, and what does not: the docs say a unique column will [elimin
 - **A public link has no protection against floods.** Anyone who has it can send answers with a script. A survey stops at about 5000 answers. Close it if something looks wrong, and use invitations when the numbers matter.
 - **Invitation links are shown once.** Only their hash is stored. If one gets lost, make a new one. The old one keeps working until it is used.
 - **There is one editor key** for everyone who edits, and it opens all surveys. For several editors with different rights, add [Catalyst Authentication](https://docs.catalyst.zoho.com/en/cloud-scale/help/authentication/native-catalyst-authentication/hosted-authentication-type/introduction/).
-- **ZCQL returns at most 300 rows, and a DELETE removes at most 300.** The function reads page by page and repeats the DELETE until nothing is left.
+- **ZCQL returns at most 300 rows by default, and a DELETE removes at most 300 by default.** The function reads page by page and repeats the DELETE until nothing is left.
 - **`new Datastore(app)`, always with the app.** Always pass the app to the service class, so calls run with the scope you chose. A test checks it.
 - **A deploy replaces the environment variables** with the ones in `catalyst-config.json`. Change them there, not only in the console.
 - **Cookies.** This app sets none. Catalyst adds technical cookies of its own to the answers of a function, so do not write "no cookies" into your privacy notice.
@@ -204,6 +204,10 @@ What backs this up, and what does not: the docs say a unique column will [elimin
 ## When not to use this
 
 If you need logic between questions, files, several languages, reminders by email or serious protection against cheating, use a finished product such as [Zoho Survey](https://www.zoho.com/survey/). For elections or anything that must be secret and countable at the same time, use neither. Use this when you want a small survey you can change, or a pattern for "exactly one answer for each invitation".
+
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
 
 ## Related examples
 

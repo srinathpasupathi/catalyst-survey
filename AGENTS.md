@@ -32,7 +32,7 @@ Survey app on Catalyst by Zoho. One Advanced I/O function that also serves both 
 - `INVALID_ID` can also mean that a table is missing. Do not turn it into a 404.
 - A conditional UPDATE is not a lock. Use an insert into a unique column.
 - ZCQL `=` ignores upper and lower case, unique columns do not. IDs and hashes are lower case only for that reason.
-- `LIMIT offset,count` counts from 1 and gives at most 300 rows. A DELETE removes at most 300. ROWID order is not insertion order.
+- `LIMIT offset,count` counts from 1 and gives at most 300 rows by default. A DELETE removes at most 300 by default. ROWID order is not insertion order.
 - ZCQL has no bind parameters here. Only values that pass `literal()` or `int()` in `store.js` may go into a query.
 - `API_KEY` is a reserved name for environment variables, and `result` is a reserved column name.
 
@@ -45,3 +45,7 @@ Survey app on Catalyst by Zoho. One Advanced I/O function that also serves both 
 - Text from people goes into the pages with `textContent` and into CSV through `csvCell()`.
 - The privacy texts in `page/answer.js` must match what is stored and logged. The access log of Catalyst has the time and the network address of every request, and Data Store saves the time of every row, so do not call any survey anonymous. If you store more, say so there.
 - Do not claim live tests that nobody ran.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
