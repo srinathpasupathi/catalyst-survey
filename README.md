@@ -99,6 +99,8 @@ Keep the key in a password manager. Put the hash into `catalyst-config.json` as 
 
 ### 3. Deploy
 
+The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
+
 ```bash
 npm install -g zcatalyst-cli
 catalyst login
@@ -196,7 +198,7 @@ What backs this up, and what does not: the docs say a unique column will [elimin
 - **A public link has no protection against floods.** Anyone who has it can send answers with a script. A survey stops at about 5000 answers. Close it if something looks wrong, and use invitations when the numbers matter.
 - **Invitation links are shown once.** Only their hash is stored. If one gets lost, make a new one. The old one keeps working until it is used.
 - **There is one editor key** for everyone who edits, and it opens all surveys. For several editors with different rights, add [Catalyst Authentication](https://docs.catalyst.zoho.com/en/cloud-scale/help/authentication/native-catalyst-authentication/hosted-authentication-type/introduction/).
-- **ZCQL returns at most 300 rows by default, and a DELETE removes at most 300 by default.** The function reads page by page and repeats the DELETE until nothing is left.
+- **By default, ZCQL returns at most 300 rows, and a DELETE removes at most 300.** The function reads page by page and repeats the DELETE until nothing is left.
 - **`new Datastore(app)`, always with the app.** Always pass the app to the service class, so calls run with the scope you chose. A test checks it.
 - **A deploy replaces the environment variables** with the ones in `catalyst-config.json`. Change them there, not only in the console.
 - **Cookies.** This app sets none. Catalyst adds technical cookies of its own to the answers of a function, so do not write "no cookies" into your privacy notice.
