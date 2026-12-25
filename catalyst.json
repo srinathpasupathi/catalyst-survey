@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["survey_api"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

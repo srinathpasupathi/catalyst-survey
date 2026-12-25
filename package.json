@@ -1,0 +1,15 @@
+{
+  "name": "catalyst-survey",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Survey app on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/survey_api",
+    "key": "node dev/key.js",
+    "dev": "node dev/server.js",
+    "race": "node dev/race.js",
+    "test": "node --test"
+  }
+}

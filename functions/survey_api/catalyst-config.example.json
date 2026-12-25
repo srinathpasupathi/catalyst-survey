@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "survey_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "EDITOR_KEY_HASH": "put the hash from npm run key here"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

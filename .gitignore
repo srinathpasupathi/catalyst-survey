@@ -1,0 +1,8 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+# Has the hash of your key in it
+functions/survey_api/catalyst-config.json
+REPO.json

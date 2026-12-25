@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surveys</title>
+<style>/*style*/</style>
+</head>
+<body>
+<header>
+  <h1>Surveys</h1>
+  <button id="forget" type="button" class="plain" hidden>Forget my key</button>
+</header>
+<main>
+  <p id="notice" role="status"></p>
+
+  <form id="key-form" hidden>
+    <label>Editor key
+      <input name="key" type="password" autocomplete="off" required>
+    </label>
+    <p class="small">The key stays in this browser tab until you close it.</p>
+    <button>Open</button>
+  </form>
+
+  <section id="overview" hidden>
+    <p><button id="new" type="button">New survey</button></p>
+    <ul id="surveys" class="list"></ul>
+  </section>
+
+  <section id="detail" hidden>
+    <p><button id="back" type="button" class="plain">All surveys</button></p>
+    <div id="status"></div>
+
+    <form id="survey-form">
+      <label>Title <input name="title" maxlength="150" required></label>
+      <label>Introduction (optional) <textarea name="intro" maxlength="1000"></textarea></label>
+      <fieldset id="access">
+        <legend>Who can answer?</legend>
+        <label class="choice"><input type="radio" name="access" value="open" checked> <span>Everyone with the link. People can answer more than once.</span></label>
+        <label class="choice"><input type="radio" name="access" value="invited"> <span>Only people with an invitation link. One answer for each link, and not anonymous.</span></label>
+        <p class="small">This cannot be changed later.</p>
+      </fieldset>
+      <div id="questions"></div>
+      <div class="row"><button id="add" type="button" class="plain">Add a question</button></div>
+      <p id="version-note" class="small"></p>
+      <button>Save</button>
+    </form>
+
+    <section id="invite" hidden>
+      <h2>Invitations</h2>
+      <form id="invite-form">
+        <label>Who are they for? One name on each line
+          <textarea name="labels" required></textarea>
+        </label>
+        <button>Make links</button>
+      </form>
+      <div id="links"></div>
+      <ul id="invitations" class="list"></ul>
+    </section>
+
+    <section id="results" hidden>
+      <h2>Results</h2>
+      <div id="totals"></div>
+    </section>
+
+    <section id="danger" hidden>
+      <h2>Delete</h2>
+      <p class="small">Deletes the survey, its invitations and all answers. This cannot be undone.</p>
+      <form id="delete-form">
+        <label>Type the title to confirm <input name="title" autocomplete="off" required></label>
+        <button class="plain">Delete survey and answers</button>
+      </form>
+    </section>
+  </section>
+</main>
+<script>/*script*/</script>
+</body>
+</html>
